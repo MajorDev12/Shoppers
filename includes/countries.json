@@ -1,0 +1,307 @@
+{
+  "Nairobi": [
+    "Westlands",
+    "Kasarani",
+    "Embakasi",
+    "Lang'ata",
+    "Kibra",
+    "Dagoretti",
+    "Roysambu",
+    "Starehe",
+    "Makadara",
+    "Kamukunji"
+  ],
+  "Mombasa": [
+    "Nyali",
+    "Kisauni",
+    "Changamwe",
+    "Jomvu",
+    "Likoni",
+    "Mvita"
+  ],
+  "Kisumu": [
+    "Kisumu Central",
+    "Kisumu East",
+    "Kisumu West",
+    "Muhoroni",
+    "Nyakach",
+    "Nyando",
+    "Seme"
+  ],
+  "Nakuru": [
+    "Nakuru Town East",
+    "Nakuru Town West",
+    "Naivasha",
+    "Gilgil",
+    "Molo",
+    "Njoro",
+    "Subukia"
+  ],
+  "Kiambu": [
+    "Thika",
+    "Ruiru",
+    "Juja",
+    "Kikuyu",
+    "Limuru",
+    "Kabete",
+    "Kiambaa"
+  ],
+  "Uasin Gishu": [
+    "Eldoret East",
+    "Eldoret West",
+    "Soy",
+    "Turbo",
+    "Ainabkoi",
+    "Kesses"
+  ],
+  "Machakos": [
+    "Machakos Town",
+    "Athi River",
+    "Kangundo",
+    "Mwala",
+    "Mavoko",
+    "Kathiani"
+  ],
+  "Kajiado": [
+    "Ngong",
+    "Kitengela",
+    "Ongata Rongai",
+    "Isinya",
+    "Kiserian",
+    "Loitokitok"
+  ],
+  "Meru": [
+    "Meru Town",
+    "Maua",
+    "Nkubu",
+    "Timau",
+    "Laare",
+    "Kibirichia"
+  ],
+  "Garissa": [
+    "Garissa Town",
+    "Dadaab",
+    "Hulugho",
+    "Ijara",
+    "Balambala",
+    "Fafi"
+  ],
+  "Wajir": [
+    "Wajir East",
+    "Wajir West",
+    "Wajir North",
+    "Wajir South",
+    "Tarbaj",
+    "Eldas"
+  ],
+  "Mandera": [
+    "Mandera East",
+    "Mandera West",
+    "Mandera North",
+    "Banisa",
+    "Lafey",
+    "Kutulo"
+  ],
+  "Kitui": [
+    "Kitui Central",
+    "Kitui East",
+    "Kitui South",
+    "Kitui West",
+    "Mwingi Central",
+    "Mwingi North"
+  ],
+  "Bungoma": [
+    "Bungoma Town",
+    "Webuye",
+    "Kimilili",
+    "Chwele",
+    "Sirisia",
+    "Kanduyi"
+  ],
+  "Busia": [
+    "Busia Town",
+    "Malaba",
+    "Nambale",
+    "Butula",
+    "Port Victoria",
+    "Funyula"
+  ],
+  "Nyeri": [
+    "Nyeri Town",
+    "Karatina",
+    "Othaya",
+    "Mukurweini",
+    "Tetu",
+    "Mathira"
+  ],
+  "Murang'a": [
+    "Murang'a Town",
+    "Kangema",
+    "Kigumo",
+    "Kandara",
+    "Maragua",
+    "Gatanga"
+  ],
+  "Embu": [
+    "Embu Town",
+    "Runyenjes",
+    "Siakago",
+    "Manyatta",
+    "Mbeere South",
+    "Mbeere North"
+  ],
+  "Tharaka-Nithi": [
+    "Chuka",
+    "Marimanti",
+    "Gatunga",
+    "Kathwana"
+  ],
+  "Kericho": [
+    "Kericho Town",
+    "Litein",
+    "Londiani",
+    "Kipkelion",
+    "Bureti"
+  ],
+  "Bomet": [
+    "Bomet Town",
+    "Sotik",
+    "Longisa",
+    "Chepalungu",
+    "Konoin"
+  ],
+  "Nandi": [
+    "Kapsabet",
+    "Nandi Hills",
+    "Mosoriot",
+    "Kabiyet",
+    "Chemelil"
+  ],
+  "Kakamega": [
+    "Kakamega Town",
+    "Mumias",
+    "Malava",
+    "Lugari",
+    "Butere",
+    "Ikolomani"
+  ],
+  "Siaya": [
+    "Siaya Town",
+    "Bondo",
+    "Ugunja",
+    "Ukwala",
+    "Rarieda"
+  ],
+  "Homa Bay": [
+    "Homa Bay Town",
+    "Mbita",
+    "Kendu Bay",
+    "Rongo",
+    "Ndhiwa"
+  ],
+  "Migori": [
+    "Migori Town",
+    "Awendo",
+    "Kuria East",
+    "Kuria West",
+    "Rongo"
+  ],
+  "Narok": [
+    "Narok Town",
+    "Kilgoris",
+    "Ololulung'a",
+    "Suswa"
+  ],
+  "Kisii": [
+    "Kisii Town",
+    "Ogembo",
+    "Nyamache",
+    "Keumbu"
+  ],
+  "Nyamira": [
+    "Nyamira Town",
+    "Keroka",
+    "Nyansiongo",
+    "Ekerenyo"
+  ],
+  "Laikipia": [
+    "Nanyuki",
+    "Rumuruti",
+    "Nyahururu"
+  ],
+  "Isiolo": [
+    "Isiolo Town",
+    "Garbatulla",
+    "Merti"
+  ],
+  "Marsabit": [
+    "Marsabit Town",
+    "Moyale",
+    "North Horr",
+    "Laisamis"
+  ],
+  "Turkana": [
+    "Lodwar",
+    "Lokichoggio",
+    "Kakuma",
+    "Kalokol"
+  ],
+  "West Pokot": [
+    "Kapenguria",
+    "Makutano",
+    "Sigor"
+  ],
+  "Elgeyo-Marakwet": [
+    "Iten",
+    "Kapsowar",
+    "Chepkorio"
+  ],
+  "Trans Nzoia": [
+    "Kitale",
+    "Endebess",
+    "Kwanza"
+  ],
+  "Samburu": [
+    "Maralal",
+    "Baragoi",
+    "Wamba"
+  ],
+  "Baringo": [
+    "Kabarnet",
+    "Eldama Ravine",
+    "Marigat"
+  ],
+  "Vihiga": [
+    "Mbale",
+    "Luanda",
+    "Sabatia"
+  ],
+  "Taita-Taveta": [
+    "Voi",
+    "Taveta",
+    "Wundanyi",
+    "Mwatate"
+  ],
+  "Kilifi": [
+    "Kilifi Town",
+    "Malindi",
+    "Kaloleni",
+    "Mtwapa"
+  ],
+  "Kwale": [
+    "Ukunda",
+    "Diani",
+    "Kinango",
+    "Msambweni"
+  ],
+  "Lamu": [
+    "Lamu Town",
+    "Mpeketoni",
+    "Faza"
+  ],
+  "Tana River": [
+    "Hola",
+    "Garsen",
+    "Bura"
+  ]
+}
